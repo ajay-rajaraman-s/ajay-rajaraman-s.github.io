@@ -68,35 +68,36 @@ header {
 }
 /* Publications list format */
 .pub-list {
-  max-width: 900px;
-  margin: 40px auto;
+  max-width: 1000px;
+  margin: 50px auto;
   padding: 20px;
   font-family: "Helvetica Neue", Arial, sans-serif;
-  font-size: 1.05em; /* bigger font */
-  line-height: 1.7;  /* more spacing for readability */
+  font-size: 1.25em;   /* larger base font */
+  line-height: 1.9;    /* more spacing */
 }
 
 .pub-list ul {
-  padding-left: 20px;
+  padding-left: 25px;
 }
 
 .pub-list li {
-  margin-bottom: 22px;
+  margin-bottom: 28px; /* more spacing between items */
 }
 
 .pub-list strong {
-  font-size: 1.1em;
+  font-size: 1.3em;    /* bigger title */
   color: #111;
 }
 
 .pub-list span {
-  color: #666;
-  font-size: 0.95em;
+  color: #555;
+  font-size: 1.05em;   /* journal/year text also bigger */
 }
 
 .pub-list a {
   color: #007bff;
   text-decoration: none;
+  font-weight: bold;
 }
 
 .pub-list a:hover {
