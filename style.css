@@ -66,89 +66,41 @@ header {
   margin-right: auto;
   object-fit: cover; /* crop nicely if needed */
 }
-ChatGPT said:
-
-Perfect 👍 thanks for showing me the style you want — that compact bullet-point publication list with bold titles, linked co-authors, and journal/conference info. Let’s reformat your publications like that.
-
-📄 Updated publications.html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Publications - Ajay Rajaraman</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header>
-    <h1>Publications</h1>
-    <nav>
-      <ul class="nav-buttons">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="publications.html" class="active">Publications</a></li>
-        <li><a href="projects.html">Projects</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <section class="pub-list">
-
-    <p><em>Unless mentioned otherwise, all names are listed in publication order.</em></p>
-
-    <ul>
-      <!-- Publication 1 -->
-      <li>
-        <strong>Rapid, Point-of-Care Bone Marrow Aspirate Adequacy Assessment Via Deep Ultraviolet Microscopy</strong>  
-        <span>(Laboratory Investigation, 2024)</span>  
-        <br>
-        with Viswanath Gorti, <b>Ajay Rajaraman Subramanian</b>, Ashkan Ojaghi, Joseph Nsonwu-Farley, Reginald Tran, Evelyn Kendall Williams, Omar Torres, Ahmed Aljudi, Waitman Aumann, Francisco E. Robles
-      </li>
-
-      <!-- Poster -->
-      <li>
-        <strong>Deep-ultraviolet microscopy for analysis of bone marrow aspirate adequacy</strong>  
-        <span>(Poster + Paper, March 2024)</span>  
-        <br>
-        with Viswanath Gorti, <b>Ajay Rajaraman</b>, Ahmed Aljudi, Waitman Aumann, Francisco Robles
-      </li>
-
-      <!-- Publication 2 -->
-      <li>
-        <strong>A New Computerized Method of Detecting Leukemia</strong>  
-        <span>(Turkish Online Journal of Qualitative Inquiry, Oct 2021)</span>  
-        <br>
-        with <b>Ajay Rajaraman</b>, Anupam P Patil, Hrithik Sivadasan, Beena Ullala Mata BN, Kaliprasad CS
-      </li>
-    </ul>
-
-  </section>
-</body>
-</html>
-
-📑 Add styling in style.css
 /* Publications list format */
 .pub-list {
   max-width: 900px;
   margin: 40px auto;
   padding: 20px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.05em; /* bigger font */
+  line-height: 1.7;  /* more spacing for readability */
 }
 
 .pub-list ul {
   padding-left: 20px;
-  line-height: 1.6;
 }
 
 .pub-list li {
-  margin-bottom: 20px;
+  margin-bottom: 22px;
 }
 
 .pub-list strong {
-  font-size: 1.05em;
-  color: #222;
+  font-size: 1.1em;
+  color: #111;
 }
 
 .pub-list span {
   color: #666;
   font-size: 0.95em;
 }
+
+.pub-list a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.pub-list a:hover {
+  text-decoration: underline;
+}
+
 
