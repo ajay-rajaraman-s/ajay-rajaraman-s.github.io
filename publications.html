@@ -3,60 +3,96 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Publications - Ajay Rajaraman</title>
+  <title>Publications — Ajay Rajaraman Subramanian</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Publications</h1>
-    <nav>
+
+  <nav class="top-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">ARS</a>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="publications.html" class="active">Publications</a></li>
-        <li><a href="projects.html">Projects</a></li>
       </ul>
-    </nav>
-  </header>
+    </div>
+  </nav>
 
-  <section class="pub-list">
+  <main class="pub-main">
+    <div class="page-header">
+      <p class="page-label">Research Output</p>
+      <h1 class="page-title">Publications</h1>
+    </div>
 
-    <ul>
-      <!-- Publication 1 -->
-      <li>
-        <strong>
+    <div class="pub-list">
+
+      <article class="pub-card">
+        <div class="pub-meta">
+          <span class="pub-year">2024</span>
+          <span class="pub-type journal">Journal</span>
+        </div>
+        <h2 class="pub-title">
           <a href="https://www.sciencedirect.com/science/article/pii/S0023683725000121" target="_blank">
             Rapid, Point-of-Care Bone Marrow Aspirate Adequacy Assessment Via Deep Ultraviolet Microscopy
           </a>
-        </strong>  
-        <span>(Laboratory Investigation, 2024)</span>  
-        <br>
-        with Viswanath Gorti, <b>Ajay Rajaraman Subramanian</b>, Ashkan Ojaghi, Joseph Nsonwu-Farley, Reginald Tran, Evelyn Kendall Williams, Omar Torres, Ahmed Aljudi, Waitman Aumann, Francisco E. Robles
-      </li>
+        </h2>
+        <p class="pub-venue">Laboratory Investigation, 2024</p>
+        <p class="pub-authors">
+          Viswanath Gorti, <strong>Ajay Rajaraman Subramanian</strong>, Ashkan Ojaghi, Joseph Nsonwu-Farley, Reginald Tran, Evelyn Kendall Williams, Omar Torres, Ahmed Aljudi, Waitman Aumann, Francisco E. Robles
+        </p>
+        <a href="https://www.sciencedirect.com/science/article/pii/S0023683725000121" target="_blank" class="pub-link">
+          Read paper <i class="fas fa-arrow-right"></i>
+        </a>
+      </article>
 
-      <!-- Poster -->
-      <li>
-        <strong>
+      <article class="pub-card">
+        <div class="pub-meta">
+          <span class="pub-year">2024</span>
+          <span class="pub-type conference">Poster + Paper</span>
+        </div>
+        <h2 class="pub-title">
           <a href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12850/128500L/Deep-ultraviolet-microscopy-for-analysis-of-bone-marrow-aspirate-adequacy/10.1117/12.3002646.short" target="_blank">
-            Deep-ultraviolet microscopy for analysis of bone marrow aspirate adequacy
+            Deep-Ultraviolet Microscopy for Analysis of Bone Marrow Aspirate Adequacy
           </a>
-        </strong>  
-        <span>(Poster + Paper, March 2024)</span>  
-        <br>
-        with Viswanath Gorti, <b>Ajay Rajaraman</b>, Ahmed Aljudi, Waitman Aumann, Francisco Robles
-      </li>
+        </h2>
+        <p class="pub-venue">SPIE Medical Imaging, March 2024</p>
+        <p class="pub-authors">
+          Viswanath Gorti, <strong>Ajay Rajaraman</strong>, Ahmed Aljudi, Waitman Aumann, Francisco Robles
+        </p>
+        <a href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12850/128500L/Deep-ultraviolet-microscopy-for-analysis-of-bone-marrow-aspirate-adequacy/10.1117/12.3002646.short" target="_blank" class="pub-link">
+          Read paper <i class="fas fa-arrow-right"></i>
+        </a>
+      </article>
 
-      <!-- Publication 2 -->
-      <li>
-        <strong>
+      <article class="pub-card">
+        <div class="pub-meta">
+          <span class="pub-year">2021</span>
+          <span class="pub-type journal">Journal</span>
+        </div>
+        <h2 class="pub-title">
           <a href="https://www.researchgate.net/publication/356378776_A_new_computerized_method_of_detecting_leukemia" target="_blank">
             A New Computerized Method of Detecting Leukemia
           </a>
-        </strong>  
-        <span>(Turkish Online Journal of Qualitative Inquiry, Oct 2021)</span>  
-        <br>
-        with <b>Ajay Rajaraman</b>, Anupam P Patil, Hrithik Sivadasan, Beena Ullala Mata BN, Kaliprasad CS
-      </li>
-    </ul>
-  </section>
+        </h2>
+        <p class="pub-venue">Turkish Online Journal of Qualitative Inquiry, October 2021</p>
+        <p class="pub-authors">
+          <strong>Ajay Rajaraman</strong>, Anupam P Patil, Hrithik Sivadasan, Beena Ullala Mata BN, Kaliprasad CS
+        </p>
+        <a href="https://www.researchgate.net/publication/356378776_A_new_computerized_method_of_detecting_leukemia" target="_blank" class="pub-link">
+          Read paper <i class="fas fa-arrow-right"></i>
+        </a>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Ajay Rajaraman Subramanian · Georgia Institute of Technology</p>
+  </footer>
+
 </body>
 </html>

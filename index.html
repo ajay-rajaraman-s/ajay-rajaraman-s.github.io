@@ -3,58 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ajay Rajaraman Subramanian - Home</title>
-  <link rel="stylesheet" href="style.css">
-  <!-- FontAwesome for icons -->
+  <title>Ajay Rajaraman Subramanian</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Ajay Rajaraman Subramanian</h1>
-    <nav>
+
+  <nav class="top-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">ARS</a>
       <ul class="nav-links">
         <li><a href="index.html" class="active">Home</a></li>
         <li><a href="publications.html">Publications</a></li>
-        <li><a href="projects.html">Projects</a></li>
       </ul>
-    </nav>
-  </header>
-
-  <section class="profile-card">
-    <img src="Ajay photo.jpg" alt="Ajay Rajaraman" class="profile-photo">
-    <h2>Ajay Rajaraman Subramanian</h2>
-    <p>PhD Student</p>
-    <p>Georgia Institute of Technology</p>
-    <p><a href="mailto:ajayrajaraman@gatech.edu" class="email">ajayrajaraman@gatech.edu</a></p>
-
-    <div class="social-icons">
-      <a href="https://scholar.google.com/citations?user=kwXPRlQAAAAJ&hl=en" target="_blank">
-        <i class="fa-brands fa-google-scholar"></i>
-      </a>
-      <a href="https://www.linkedin.com/in/ajay-rajaraman/" target="_blank">
-        <i class="fab fa-linkedin"></i>
-      </a>
     </div>
-  </section>
+  </nav>
 
-  <section class="about-me">
+  <main class="home-main">
+    <div class="hero-grid">
 
-  <p>
-    I am a second-year PhD student in the 
-    <strong>Electrical and Computer Engineering (ECE)</strong> department at 
-    <strong>Georgia Tech</strong>. I am pursuing my PhD under 
-    <a href="https://scholar.google.com/citations?user=deMrrCkAAAAJ&hl=en" target="_blank">
-      Dr. Anant Madabhushi
-    </a>.  
-  </p>
-  <p>
-    My research focuses on <strong>3D prostate cancer analysis</strong>, 
-    <strong>vision-language models (VLMs)</strong>, and 
-    <strong>large language models (LLMs)</strong> for digital pathology.  
-    I am especially passionate about <strong>histopathology</strong> and enjoy 
-    working at the intersection of AI and medicine.  
-  </p>
-</section>
+      <div class="hero-left">
+        <div class="tag">PhD Student · Georgia Tech</div>
+        <h1 class="hero-name">Ajay<br>Rajaraman<br><em>Subramanian</em></h1>
+        <div class="divider"></div>
+        <p class="hero-bio">
+          I am a second-year PhD student in the <strong>Electrical and Computer Engineering</strong> department at <strong>Georgia Institute of Technology</strong>, advised by <a href="https://scholar.google.com/citations?user=deMrrCkAAAAJ&hl=en" target="_blank">Dr. Anant Madabhushi</a>.
+        </p>
+        <p class="hero-bio">
+          My research focuses on <strong>3D prostate cancer analysis</strong>, <strong>vision-language models</strong>, and <strong>large language models</strong> for digital pathology — working at the intersection of AI and medicine.
+        </p>
+        <div class="contact-row">
+          <a href="mailto:ajayrajaraman@gatech.edu" class="contact-link">
+            <i class="fas fa-envelope"></i>
+            ajayrajaraman@gatech.edu
+          </a>
+          <a href="https://scholar.google.com/citations?user=kwXPRlQAAAAJ&hl=en" target="_blank" class="contact-link">
+            <i class="fa-brands fa-google-scholar"></i>
+            Google Scholar
+          </a>
+          <a href="https://www.linkedin.com/in/ajay-rajaraman/" target="_blank" class="contact-link">
+            <i class="fab fa-linkedin"></i>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="photo-frame">
+          <img src="Ajay photo.jpg" alt="Ajay Rajaraman Subramanian" class="profile-photo">
+          <div class="photo-accent"></div>
+        </div>
+        <div class="affiliation-badge">
+          <span class="badge-label">Affiliated with</span>
+          <span class="badge-name">Madabhushi Lab</span>
+          <span class="badge-dept">ECE · Georgia Tech</span>
+        </div>
+      </div>
+
+    </div>
+
+    <section class="interests-strip">
+      <span class="interest-item"><span class="interest-dot"></span>Digital Pathology</span>
+      <span class="sep">·</span>
+      <span class="interest-item"><span class="interest-dot"></span>Prostate Cancer Analysis</span>
+      <span class="sep">·</span>
+      <span class="interest-item"><span class="interest-dot"></span>Vision-Language Models</span>
+      <span class="sep">·</span>
+      <span class="interest-item"><span class="interest-dot"></span>Histopathology</span>
+      <span class="sep">·</span>
+      <span class="interest-item"><span class="interest-dot"></span>Medical AI</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Ajay Rajaraman Subramanian · Georgia Institute of Technology</p>
+  </footer>
 
 </body>
 </html>
