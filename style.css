@@ -183,6 +183,7 @@ img { display: block; max-width: 100%; }
   gap: 12px;
   width: 100%;
   padding-top: 4px;
+  align-items: center;
 }
 
 .contact-link {
