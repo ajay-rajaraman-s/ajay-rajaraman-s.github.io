@@ -385,6 +385,11 @@ img { display: block; max-width: 100%; }
   color: var(--accent-warm);
 }
 
+.pub-type.thesis {
+  background: #EEF7EE;
+  color: #2E7D32;
+}
+
 .pub-title {
   font-family: var(--font-serif);
   font-size: 1.35rem;
