@@ -389,6 +389,11 @@ img { display: block; max-width: 100%; }
   color: #2E7D32;
 }
 
+.pub-type.preprint {
+  background: #F1ECF8;
+  color: #5E35B1;
+}
+
 .pub-title {
   font-family: var(--font-serif);
   font-size: 1.35rem;
